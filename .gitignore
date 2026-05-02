@@ -1,0 +1,86 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+
+# Build outputs - MUST BE IGNORED
+dist
+dist-ssr
+build
+.next
+*.local
+
+# Environment Variables (CRITICAL - Never commit secrets)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.production.local
+.env.development
+.env.development.local
+backend/.env
+backend/.env.local
+backend/.env.*.local
+backend/.env.production
+backend/node_modules
+backend/dist
+frontend/.env
+frontend/.env.local
+frontend/node_modules
+frontend/dist
+
+# Editor
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+
+# IDE
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Testing
+coverage
+.nyc_output
+
+# Miscellaneous
+.cache
+.vercel
+
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+*~
+.project
+.classpath
+*.c9/
+*.iml
+.vscode-test
+
+# Temp files
+tmp/
+temp/
+*.tmp*.bak
+*.backup
+*.swp
+*.swo
